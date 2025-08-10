@@ -1,0 +1,34 @@
+# Edge Lab Configuration
+
+# Data settings
+data:
+  cache_dir: "data"
+  default_timeframe: "D"
+  default_start: "2010-01-01"
+  default_end: "2025-01-01"
+
+# Risk management
+risk:
+  per_trade_risk: 0.005  # 0.5% per trade
+  max_open_risk: 0.02   # 2% max open risk
+  daily_loss_limit: 0.01 # 1% daily loss limit
+  weekly_loss_limit: 0.03 # 3% weekly loss limit
+
+# Broker settings
+broker:
+  commission: 0.0005  # 0.05%
+  slippage: 0.0001    # 0.01%
+  initial_cash: 100000
+
+# Walk-forward settings
+walkforward:
+  train_days: 756  # ~3 years
+  test_days: 252   # ~1 year
+  step_days: 252   # 1 year step
+
+# Output settings
+output:
+  runs_dir: "runs"
+  charts: true
+  save_trades: true
+  save_stats: true
